@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "master": {
+    "bytes": 175800177,
+    "sha256": "89ed49c1617e2fcead31b55010f59b533df7c02a4d02873689cfca2dd19b70b5"
+  },
+  "recipe_rows": "[part, offset, bytes] in master file order; 0-23 video, 24 mix, 25 inflated container",
+  "packet_counts": {
+    "video": 10800,
+    "audio": 8439
+  },
+  "container_bytes": 286637,
+  "sources": {
+    "assets/shots/00.mp4": {
+      "bytes": 9774498,
+      "sha256": "ca64254288ce5e6b28fe693c9d13cf4f1f33179ebda089376931520078e28483"
+    },
+    "assets/shots/01.mp4": {
+      "bytes": 5427232,
+      "sha256": "fa1cd311396a0021aa081c4ff3543159f7d671796ffa07c97fb0e9325a1aae6f"
+    },
+    "assets/shots/02.mp4": {
+      "bytes": 9807023,
+      "sha256": "ac1a7bdc89ff1807ab28dc06979d272b8043425a137ff889146db35c1777533f"
+    },
+    "assets/shots/03.mp4": {
+      "bytes": 9050932,
+      "sha256": "76b616020aaab873cd46b88ca51b5049cb975824131c21e5870bfe8188b50285"
+    },
+    "assets/shots/04.mp4": {
+      "bytes": 8477846,
+      "sha256": "b09cb62d50806ea2ddc02fa26d887e8d4a1edb8233bc0c1e6ccf366d25e5053b"
+    },
+    "assets/shots/05.mp4": {
+      "bytes": 8115574,
+      "sha256": "d5b1335b3d11cb638e21e6119704dca2259e76f01c622a22160dd251139e35c7"
+    },
+    "assets/shots/06.mp4": {
+      "bytes": 6767214,
+      "sha256": "bea4aa7bf4b1d56aa8aa986217562cbafaed7f1adfe05d46a6462b6bb2514e31"
+    },
+    "assets/shots/07.mp4": {
+      "bytes": 8712002,
+      "sha256": "05be3e030e3bdb995eb6e0893a5ed587a19ec954d78fb4de67ebcf78c0847942"
+    },
+    "assets/shots/08.mp4": {
+      "bytes": 8223739,
+      "sha256": "8488c3a360b747ab5a118accec29280776bca5e8614bb4796bb6e4a1afe0f004"
+    },
+    "assets/shots/09.mp4": {
+      "bytes": 6664653,
+      "sha256": "bc87638c38d638099ad2893bbecb0e2063933ef198907839a0eeb377b95aa7a5"
+    },
+    "assets/shots/10.mp4": {
+      "bytes": 6738902,
+      "sha256": "e50241a414fcc65bd03db19a60830e4c0f46ad3d2afa813c05aff401197df8b3"
+    },
+    "assets/shots/11.mp4": {
+      "bytes": 7017873,
+      "sha256": "4a9d26a439eb2ee728365b2fbfcd1912e047b4e8a2026b10c6164e2e77521ee0"
+    },
+    "assets/shots/12.mp4": {
+      "bytes": 7772203,
+      "sha256": "b859749df77e3e9ba1852dd74db0e9f108b6fc0d49eb521e124bf22ea6433c96"
+    },
+    "assets/shots/13.mp4": {
+      "bytes": 8950398,
+      "sha256": "c28d090c5df5bf31dfa97e554cad2300e9856482be7601e68ae74ef28e0bdab4"
+    },
+    "assets/shots/14.mp4": {
+      "bytes": 7084019,
+      "sha256": "951a731cba8b9b1e91cc7d1fe422a813e84c885cda8e8a91d074e37ab4d7ed83"
+    },
+    "assets/shots/15.mp4": {
+      "bytes": 5631849,
+      "sha256": "bb8177f3afad4ec15a8fb9cc4181f38fb47cec13c04436f8fb5fcd7755f969df"
+    },
+    "assets/shots/16.mp4": {
+      "bytes": 7795573,
+      "sha256": "b20237dda52cf426d5f1e4ca9741c3c5957dcdc4ae90dc9eadef5f88407c774f"
+    },
+    "assets/shots/17.mp4": {
+      "bytes": 4164503,
+      "sha256": "e4cec31d01077e650e601908b657529018d0e6c181a2cade98e0777322daebf2"
+    },
+    "assets/shots/18.mp4": {
+      "bytes": 7022248,
+      "sha256": "a54acffacbee0f996a296a60798aa8774cac6a67681ad266f6f2acd9d5ee78d6"
+    },
+    "assets/shots/19.mp4": {
+      "bytes": 7198757,
+      "sha256": "b65f1344a66b4b7ca8cabe9091302b7ce67639393c7ba79e21953566b631e776"
+    },
+    "assets/shots/20.mp4": {
+      "bytes": 4513849,
+      "sha256": "d598f12eed22e8f9234fb1a5dd8c0d7e5d558fb0f2f8ec63ecf9037c898cb9b3"
+    },
+    "assets/shots/21.mp4": {
+      "bytes": 6020063,
+      "sha256": "e19ef1cbb6448f90209c8e378b2038c5b455ed24a15a1e488395bfbf00acc40b"
+    },
+    "assets/shots/22.mp4": {
+      "bytes": 5209246,
+      "sha256": "a17b92e54a5d30337a03748331bcd6a6a7ecfe4fd25de6bf0dc0460c8a2c448c"
+    },
+    "assets/shots/23.mp4": {
+      "bytes": 3713312,
+      "sha256": "5be8b72f17678c3135aa0855cac4d899b1c714a5edb75aad1678c0679a95edf1"
+    },
+    "assets/mix.m4a": {
+      "bytes": 5842630,
+      "sha256": "e6629efa27535457baa44757b8875beb838118e7e0f4ddf6b8788d1f3e1aa39d"
+    },
+    "project/archive/container.bin.gz": {
+      "bytes": 116887,
+      "sha256": "ecd3f7095fc79f2fd369e1ee39e7699756413ff92fc40207a3516fd3b0834f7f"
+    },
+    "project/archive/packets.json.gz": {
+      "bytes": 121756,
+      "sha256": "dd99329f234590309cb0a8279a048c2bfa808ac62028e4d5b3d4ca5d4755f199"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Optional, used only to recompute depth fields or synthesize a new mix.
+numpy>=1.24,<3
+scipy>=1.10,<2
+# For a user-supplied dynamic NCHW depth model also install onnxruntime.
