@@ -1,0 +1,50 @@
+;FFMETADATA1
+title=설악산의 겨울 | 상고대 핀 산길
+artist=synabreu
+description=오색의 상고대 숲길, 천불동계곡의 빙폭, 공룡능선과 대청봉의 설경, 서북능선에서 만난 얼음 결정과 귀때기청봉의 일몰을 담은 3분간의 1인칭 겨울 산행. AI로 재구성한 설경에 3D 카메라와 눈발을 더했다. 구간별 풍경을 엮었으며 실제 지형이나 탐방로와 차이가 있을 수 있다.
+comment=Winter in Seoraksan. An original virtual hike through snow and rime ice. AI-generated winter landscapes, depth-based 3D rendering, snowfall simulation, naturalistic stereo ambience and Foley.
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=30000
+title=오색 · 상고대 숲길
+[CHAPTER]
+TIMEBASE=1/1000
+START=30000
+END=52500
+title=천불동계곡 · 얼음폭포
+[CHAPTER]
+TIMEBASE=1/1000
+START=52500
+END=82500
+title=공룡능선 · 아침 햇살
+[CHAPTER]
+TIMEBASE=1/1000
+START=82500
+END=105000
+title=희운각 가는 길
+[CHAPTER]
+TIMEBASE=1/1000
+START=105000
+END=120000
+title=소청 · 눈 덮인 능선
+[CHAPTER]
+TIMEBASE=1/1000
+START=120000
+END=135000
+title=대청봉 · 겨울 운해
+[CHAPTER]
+TIMEBASE=1/1000
+START=135000
+END=150000
+title=서북능선 · 귀때기청봉 너덜길
+[CHAPTER]
+TIMEBASE=1/1000
+START=150000
+END=165000
+title=상고대 · 나뭇가지에 핀 얼음 결정
+[CHAPTER]
+TIMEBASE=1/1000
+START=165000
+END=180000
+title=귀때기청봉 · 일몰

@@ -1,0 +1,8 @@
+/build/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local input for full restoration only
+/assets/shots/02.mp4
