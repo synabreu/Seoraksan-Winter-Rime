@@ -52,15 +52,13 @@ class TestWinterProject(unittest.TestCase):
 
     def test_archive_inputs(self):
         sources = json.loads((ROOT/archive.MANIFEST).read_text(encoding='utf-8'))['sources']
+        for shot in archive.SHOTS:
+            self.assertIn(shot.as_posix(), sources)
         for name, expected in sources.items():
             path = ROOT/name
-            if name == 'assets/shots/02.mp4' and not path.exists():
-                continue
             with self.subTest(path=name):
                 self.assertEqual(archive.fingerprint(path), expected)
 
-    @unittest.skipUnless((ROOT/'assets/shots/02.mp4').is_file(),
-                         'Full restoration requires shot 02 from the original source ZIP')
     def test_restoration(self):
         ref = json.loads((ROOT/archive.MANIFEST).read_text(encoding='utf-8'))['master']
         self.assertEqual(ref['bytes'], 175800177)
